@@ -1,0 +1,16 @@
+organism:
+  name: "agent-001"
+  brain:
+    provider: "anthropic"
+    model: "claude-sonnet-4-20250514"
+
+  organs:
+    heart:
+      enabled: true
+      heartbeat_interval_ms: 5000
+      cardiac_arrest_threshold: 3
+
+    mouth:
+      enabled: true
+
+  hormones: {}
